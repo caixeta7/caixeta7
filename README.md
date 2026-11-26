@@ -34,8 +34,8 @@ Graduado em Análise e Desenvolvimento de Sistemas · Pós-graduação em Segura
 | Projeto | O que faz | Stack |
 |---|---|---|
 | [**phishcheck**](https://github.com/caixeta7/phishcheck) | Analisa e-mails, URLs e domínios suspeitos: SPF/DMARC, WHOIS, reputação de IP + VirusTotal, Safe Browsing e AbuseIPDB | `FastAPI` `React` |
-| [**painel-inventario-corporativo**](https://github.com/caixeta7/painel-inventario-corporativo) | Inventário em tempo real do parque Windows — 50+ atributos por máquina via WMI, filtros e exportação CSV | `Flask` `SQLite` `WMI` |
-| [**uptime-checker-massa**](https://github.com/caixeta7/uptime-checker-massa) | Audita 500+ máquinas em menos de 3 min com RunspacePool (80 threads) e gera relatório Excel | `PowerShell` |
+| [**painel-inventario-corporativo**](https://github.com/caixeta7/painel-inventario-corporativo) | Inventário do parque Windows via WMI, com até 200 coletas paralelas, filtros e exportação para Excel | `Flask` `SQLite` `WMI` |
+| [**uptime-checker-massa**](https://github.com/caixeta7/uptime-checker-massa) | Consulta uptime e usuário logado de várias máquinas com RunspacePool (até 80 threads) e gera relatório Excel | `PowerShell` |
 | [**coletor-perfil-remoto**](https://github.com/caixeta7/coletor-perfil-remoto) | Migração de perfis Windows pela rede com interface gráfica, tratando ACLs e arquivos em uso | `Python` `Tkinter` `Robocopy` |
 | [**otimizador-rotas**](https://github.com/caixeta7/otimizador-rotas) | Otimização de rotas de entrega (~35% menos distância que heurística gulosa), com auth JWT | `FastAPI` `OR-Tools` `OSRM` |
 
