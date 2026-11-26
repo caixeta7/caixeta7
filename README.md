@@ -14,7 +14,7 @@ Analista de TI em São Paulo, focado em **gestão de identidades (IAM)**, **segu
 
 No dia a dia trabalho com Active Directory, Microsoft Entra ID, PowerShell e Python — transformando tarefas manuais de suporte e operação em ferramentas que rodam sozinhas, deixam log e podem ser auditadas.
 
-Graduado em Análise e Desenvolvimento de Sistemas · Pós-graduando em Segurança da Informação (Senac)
+Graduado em Análise e Desenvolvimento de Sistemas · Pós-graduação em Segurança da Informação (Senac)
 
 ## `$ stack`
 
@@ -37,7 +37,6 @@ Graduado em Análise e Desenvolvimento de Sistemas · Pós-graduando em Seguran�
 | [**painel-inventario-corporativo**](https://github.com/caixeta7/painel-inventario-corporativo) | Inventário em tempo real do parque Windows — 50+ atributos por máquina via WMI, filtros e exportação CSV | `Flask` `SQLite` `WMI` |
 | [**uptime-checker-massa**](https://github.com/caixeta7/uptime-checker-massa) | Audita 500+ máquinas em menos de 3 min com RunspacePool (80 threads) e gera relatório Excel | `PowerShell` |
 | [**coletor-perfil-remoto**](https://github.com/caixeta7/coletor-perfil-remoto) | Migração de perfis Windows pela rede com interface gráfica, tratando ACLs e arquivos em uso | `Python` `Tkinter` `Robocopy` |
-| [**inventario-ti-dashboard**](https://github.com/caixeta7/inventario-ti-dashboard) | Gestão de ativos de TI offline-first, com dark mode e PWA | `React` `TypeScript` `IndexedDB` |
 | [**otimizador-rotas**](https://github.com/caixeta7/otimizador-rotas) | Otimização de rotas de entrega (~35% menos distância que heurística gulosa), com auth JWT | `FastAPI` `OR-Tools` `OSRM` |
 
 ## `$ ls scripts/`
