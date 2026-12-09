@@ -45,7 +45,7 @@ Projetos de desenvolvimento voltados à infraestrutura, segurança, automação 
 | [**phishcheck**](https://github.com/caixeta7/phishcheck) | Plataforma para análise de e-mails, URLs e domínios suspeitos, com verificações de autenticação, reputação e inteligência de ameaças. | `FastAPI` `React` |
 | [**painel-inventario-corporativo**](https://github.com/caixeta7/painel-inventario-corporativo) | Inventário de equipamentos Windows com coleta remota via WMI, processamento paralelo, filtros e exportação para Excel. | `Flask` `SQLite` `WMI` |
 | [**uptime-checker-massa**](https://github.com/caixeta7/uptime-checker-massa) | Monitoramento simultâneo de disponibilidade, uptime e usuários conectados em máquinas Windows. | `PowerShell` |
-| [**coletor-perfil-remoto**](https://github.com/caixeta7/coletor-perfil-remoto) | Ferramenta para migração de perfis Windows pela rede, com interface gráfica e tratamento de permissões NTFS e arquivos em uso. | `Python` `Tkinter` `Robocopy` |
+| [**coletor-perfil-remoto**](https://github.com/caixeta7/coletor-perfil-remoto) | Ferramenta para migração de perfis Windows pela rede, com interface gráfica, detecção do usuário logado e tratamento de arquivos em uso. | `Python` `Tkinter` `Robocopy` |
 | [**otimizador-rotas**](https://github.com/caixeta7/otimizador-rotas) | API para otimização de rotas de entrega utilizando algoritmos de otimização e autenticação JWT. | `FastAPI` `OR-Tools` `OSRM` |
 
 ## `$ ls automation/`
